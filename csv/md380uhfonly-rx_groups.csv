@@ -1,0 +1,49 @@
+﻿no,group_list_name,contact_members
+1,Saratoga BM,Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Midwest|Indiana Link|Indiana|Indiana WX Ops|XRoads Statewide|Saratga Local
+2,Indy BM,Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Midwest|Indy/Muncie Lcl|Indiana|Indiana WX Ops
+3,Muncie BM,Indiana WX Ops|Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Indiana|Midwest|Indy/Muncie Lcl
+4,Rushville BM,Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Midwest|Rushvl Local|Indiana|Indiana Link|Indiana WX Ops|SIN|XRoads Statewide|KL7ET Alaska
+5,Shelbyville BM,Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Midwest|Shelbyv Local|Indiana|Indiana Link|Indiana WX Ops|SIN|XRoads Statewide|KL7ET Alaska
+6,Evansville BM,Local|Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Indiana|Midwest|Evansvl Local
+7,Valparaiso BM,Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Indiana|Midwest|Indiana WX Ops|Parrot 310997|Valpo Local
+8,Bedford BM,Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Indiana|Midwest|Indiana WX Ops|SIN
+9,Kokomo BM,Indiana Link|Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Indiana|Midwest|Indiana WX Ops|XRoads Statewide
+10,Columbia City BM,Local|Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Midwest|Indiana Link|Indiana WX Ops|ColCity Local|Indiana
+11,Attica BM,Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Illinois|Midwest|East Central IL|Indiana Link|Indiana WX Ops|Parke-Vermillion|SIN|Local|Indiana|XRoads Statewide
+12,Frankfort BM,Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Indiana Link|Indiana WX Ops|Local|Indiana|Midwest|XRoads Statewide
+13,W Lafayette BM,Midwest|Indiana Link|Indiana WX Ops|Local|Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Indiana|XRoads Statewide
+14,Covington BM,Local|Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Illinois|Midwest|East Central IL|Indiana Link|Indiana WX Ops|Parke-Vermillion|SIN|Indiana|XRoads Statewide
+15,Terre Haute BM,Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Midwest|Indiana WX Ops|XRoads Statewide|Local|Indiana
+16,Petersburg BM,Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Indiana|Midwest|SIN|Petrsbg Local
+17,Seymour BM,Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Indiana|Midwest|Indiana WX Ops|Seymour Local|SIN
+18,Evansvl 444 BM,Local|Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Indiana|Midwest|Evv444 Local
+19,Hartford City BM,Indiana Link|Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Indiana|Midwest|Indiana WX Ops|XRoads Statewide
+20,Auburn BM,NIARA|Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Indiana|Midwest|Indiana WX Ops|XRoads Statewide
+21,Brookville BM,Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Indiana|Midwest|Brookvl Local
+22,Cloverdale BM,Local|Indiana|Indiana WX Ops|Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Midwest|Indiana Link|XRoads Statewide
+23,Marion BM,Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Indiana|Midwest|XRoads Statewide
+24,Upland BM,Indiana Link|Worldwide BM|N America BM|TAC 310|TAC 311|Nationwide 3100|Indiana|Midwest|Indiana WX Ops|XRoads Statewide
+25,Culver XR,N America XR|TAC 310|Nationwide 3100|Parrot XR|Indiana Link|Indiana WX Ops|Local|Indiana|Midwest|Crossroads Net
+26,Elkhart XR,Local 1|Parrot XR|Indiana Link|Indiana WX Ops|Local|Indiana|Crossroads Net
+27,Ferdinand XR,N America XR|Nationwide 1776|Midwest|Local 1|Parrot XR|TAC 310|TAC 311|Indiana|Local 2|Crossroads Net
+28,Fort Wayne XR,N America XR|Midwest|Local 1|Parrot XR|Indiana Link|Indiana WX Ops|Worldwide XR|TAC 310|TAC 311|Indiana|Local 2|Crossroads Net
+29,Galveston XR,N America XR|Local 1|Parrot XR|Indiana Link|Indiana|Local 2|Midwest|Crossroads Net
+30,LaGrange XR,N America XR|TAC 310|Nationwide 3100|Local 1|Parrot XR|Indiana WX Ops|Local|TAC 311|Indiana|Midwest|Crossroads Net
+31,Marion XR,Parrot XR|Indiana Link|SIN|Indiana|Crossroads Net|Indiana WX Ops
+32,Muncie XR,N America XR|Nationwide 1776|Midwest|Local 1|Parrot XR|Indiana Link|Indiana WX Ops|Worldwide XR|TAC 310|TAC 311|Indiana|Local 2|Crossroads Net
+33,Plymouth XR,N America XR|TAC 310|Nationwide 3100|Parrot XR|Indiana Link|Indiana WX Ops|Local|Indiana|Midwest|Crossroads Net
+34,Reynolds,Local
+35,Chicago IL,Local 1|Local 2|Indiana|Midwest|N America XR|Nationwide 3100|Worldwide XR|TAC 310|TAC 311|Parrot XR
+36,Cincinnati OH,Local|Indiana|Midwest|N America XR|Nationwide 3100|Worldwide XR|TAC 310|TAC 311|Parrot XR
+37,Danville IL,Local|Indiana|Midwest|N America BM|Nationwide 3100|Worldwide BM|TAC 310|TAC 311|Parrot 310997
+38,Edgewood KY,Local|N America XR|Nationwide 3100|Worldwide XR|TAC 310|TAC 311|Parrot XR
+39,Foster,Local|Indiana|Nationwide 3100|Worldwide BM|TAC 310|TAC 311|Parrot 310997
+40,Kirksville,Local|Indiana|Nationwide 3100|Worldwide BM|TAC 310|TAC 311|Parrot 310997
+41,Kokomo 444,Local|Indiana|Midwest|N America XR|Nationwide 3100|Worldwide XR|TAC 310|TAC 311|Parrot XR
+42,LaGrange 443,Local|Indiana|Midwest|N America XR|Nationwide 3100|Worldwide XR|TAC 310|TAC 311|Parrot XR
+43,Lynn,Local|Indiana|Nationwide 3100|Worldwide BM|TAC 310|TAC 311|Parrot 310997
+44,Oblong IL,Local|Indiana|Nationwide 3100|Worldwide BM|TAC 310|TAC 311|Parrot 310997
+45,Owensboro KY,Local|Indiana|N America BM|Nationwide 3100|Worldwide BM|TAC 310|TAC 311|Parrot 310997
+46,Roadshow,Local|Indiana|Indiana TAC|Indiana Link|Indiana WX Ops|XRoads Statewide|Kentucky|Illinois|Ohio|Nationwide 3100|Worldwide BM|TAC 310|TAC 311|Parrot 310997|EMCOM US
+47,Hotspot,Reflector 9|Indiana|Indiana TAC|Indiana Link|Indiana WX Ops|XRoads Statewide|Kentucky|Illinois|Ohio|Nationwide 3100|Worldwide BM|TAC 310|TAC 311|Unlink|EMCOM US|Parrot 310997
+48,SIMPLEX UHF,Simplex DMR

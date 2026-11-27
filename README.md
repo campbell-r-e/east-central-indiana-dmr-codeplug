@@ -5,6 +5,7 @@ Codeplugs for the TYT MD-380 (UHF) and MD-UV380 family.
 | File | Radio | Notes |
 |---|---|---|
 | `md380uhfonly.rdt` | TYT MD-380 UHF (CPS V1.41 format) | Rebuilt 2026-11-26 from current, verified data (below) |
+| `csv/md380uhfonly-*.csv` | — | The MD-380 codeplug's channels, zones, contacts, RX group lists and scan lists as CSV (UTF-8 with BOM, opens in Excel). They import back into the same codeplug byte for byte |
 | `uv380codeplug.rdt` | TYT MD-UV380 / MD-UV390 | Unchanged |
 | `old/md380uhfonly-2026-11-26-bm-update.rdt` | TYT MD-380 UHF | Earlier 2026-11-26 version (BrandMeister update only) |
 | `old/md380uhfonly-2024-12-22.rdt` | TYT MD-380 UHF | The codeplug before the 2026 updates |

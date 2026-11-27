@@ -1,0 +1,45 @@
+﻿no,contact_name,call_type,call_id,call_receive_tone
+1,Worldwide BM,Group Call,91,false
+2,N America BM,Group Call,93,false
+3,TAC 310,Group Call,310,false
+4,TAC 311,Group Call,311,false
+5,Nationwide 3100,Group Call,3100,false
+6,Midwest,Group Call,3169,false
+7,Parrot BM,Private Call,9990,true
+8,Indiana Link,Group Call,31181,false
+9,Indiana,Group Call,3118,false
+10,Indiana WX Ops,Group Call,31183,false
+11,XRoads Statewide,Group Call,31189,false
+12,Saratga Local,Group Call,314987,false
+13,Indy/Muncie Lcl,Group Call,311800,false
+14,Rushvl Local,Group Call,314293,false
+15,SIN,Group Call,31188,false
+16,KL7ET Alaska,Group Call,311485,false
+17,Shelbyv Local,Group Call,311840,false
+18,Local,Group Call,2,false
+19,Evansvl Local,Group Call,311836,false
+20,Parrot 310997,Group Call,310997,false
+21,Valpo Local,Group Call,314920,false
+22,ColCity Local,Group Call,311815,false
+23,Illinois,Group Call,3117,false
+24,East Central IL,Group Call,31177,false
+25,Parke-Vermillion,Group Call,31184,false
+26,Petrsbg Local,Group Call,313779,false
+27,Seymour Local,Group Call,314346,false
+28,Evv444 Local,Group Call,313159,false
+29,NIARA,Group Call,313382,false
+30,Brookvl Local,Group Call,310963,false
+31,N America XR,Group Call,3,false
+32,Parrot XR,Group Call,9998,false
+33,Crossroads Net,Group Call,8710,false
+34,Local 1,Group Call,3181,false
+35,Nationwide 1776,Group Call,1776,false
+36,Local 2,Group Call,3166,false
+37,Worldwide XR,Group Call,1,false
+38,Indiana TAC,Group Call,31180,false
+39,Kentucky,Group Call,3121,false
+40,Ohio,Group Call,3139,false
+41,EMCOM US,Group Call,9911,false
+42,Reflector 9,Group Call,9,false
+43,Unlink,Group Call,4000,false
+44,Simplex DMR,Group Call,99,false
